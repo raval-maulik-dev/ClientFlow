@@ -30,8 +30,8 @@
                 <nav class="hidden md:flex items-center gap-6 text-sm text-[#706f6c] dark:text-[#A1A09A]">
                     <a href="#features" class="hover:text-[#1b1b18] dark:hover:text-[#EDEDEC] transition-colors">Features</a>
                     <a href="#how-it-works" class="hover:text-[#1b1b18] dark:hover:text-[#EDEDEC] transition-colors">How it works</a>
-                    <a href="#pricing" class="hover:text-[#1b1b18] dark:hover:text-[#EDEDEC] transition-colors">Pricing</a>
-                    <a href="#faq" class="hover:text-[#1b1b18] dark:hover:text-[#EDEDEC] transition-colors">FAQ</a>
+                    {{-- <a href="#pricing" class="hover:text-[#1b1b18] dark:hover:text-[#EDEDEC] transition-colors">Pricing</a> --}}
+                    {{-- <a href="#faq" class="hover:text-[#1b1b18] dark:hover:text-[#EDEDEC] transition-colors">FAQ</a> --}}
                 </nav>
 
                 @if (Route::has('login'))
@@ -254,7 +254,8 @@
             </div>
         </section>
 
-        {{-- Pricing --}}
+        @if (false)
+        {{-- Pricing (hidden) --}}
         <section id="pricing" class="max-w-6xl mx-auto px-6 py-20" x-data="{ yearly: false }">
             <div class="text-center mb-10">
                 <h2 class="text-3xl font-semibold tracking-tight mb-3">Simple, honest pricing</h2>
@@ -381,7 +382,7 @@
             @endif
         </section>
 
-        {{-- FAQ --}}
+        {{-- FAQ (hidden) --}}
         <section id="faq" class="bg-white dark:bg-[#161615] border-y border-[#e3e3e0] dark:border-[#3E3E3A]">
             <div class="max-w-3xl mx-auto px-6 py-20">
                 <div class="text-center mb-14">
@@ -424,6 +425,7 @@
                 </div>
             </div>
         </section>
+        @endif
 
         {{-- CTA --}}
         <section class="max-w-6xl mx-auto px-6 py-24 text-center">

@@ -72,7 +72,7 @@
                 </div>
                 <div>
                     <p class="text-3xl font-semibold {{ $overdueFollowUpsCount > 0 ? 'text-red-600 dark:text-red-400' : '' }}">
-                        {{ number_format($followUpsDueToday) }}
+                        {{ number_format($followUpsDueToday) }} Today
                     </p>
                     @if ($overdueFollowUpsCount > 0)
                         <p class="text-xs text-red-500 dark:text-red-400 mt-0.5">{{ $overdueFollowUpsCount }} overdue</p>
