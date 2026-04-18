@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+[x-cloak] {
+    display: none;
+}
+
+:root {
+    --canvas: #f6f6f4;
+    --surface: #ffffff;
+    --subtle: #f4f4f2;
+    --line: #e3e3e0;
+    --ink: #1b1b18;
+    --dim: #706f6c;
+    --ink-fg: #ffffff;
+    --input-bg: #ffffff;
+}
+
+.dark {
+    --canvas: #0a0a0a;
+    --surface: #161615;
+    --subtle: #1b1b18;
+    --line: #3E3E3A;
+    --ink: #EDEDEC;
+    --dim: #A1A09A;
+    --ink-fg: #1b1b18;
+    --input-bg: #0a0a0a;
+}
